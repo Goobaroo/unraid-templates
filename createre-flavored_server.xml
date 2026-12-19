@@ -12,7 +12,7 @@
   <Overview>Create Re-Flavored-6.44b Modded Minecraft Server[br][br][b]Create Re-Flavored-6.44b[/b][br]A continuation of and stability improvement on the Create Flavored modpack with a lot of vanilla++ content with a focus on Create Contraptions.[br]Version tags available:[br] - 6.44b[br] - 6.44[br] - 6.43[br] - 6.42b[br] - 6.42[br] - 6.41b[br] - 6.41[br] - 6.40[br] - 6.39[br] - 6.38[br] - 6.37[br] - 6.36[br] - 6.35[br] - 6.34[br] - 6.33[br] - 6.32[br][br][br]Setup:[br][li]You must accept the EULA by setting the [b]EULA[/b] variable to [span style='color: #00E800;']true[/span] or the install will fail.[br]Optional:[br][li]You can setup a comma separated list of players who will have admin privileges in game by setting [b]OPS[/b]</Overview>
   <Category>GameServers:</Category>
   <ExtraSearchTerms>minecraft</ExtraSearchTerms>
-  <Icon>https://media.forgecdn.net/avatars/801/833/638166120480589980.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Goobaroo/unraid-templates/main/images/createre-flavored_server-icon.png</Icon>
   <Labels/>
   <Config
       Type="Path"
