@@ -12,7 +12,7 @@
   <Overview>SevTech: Ages - 3.2.0 Modded Minecraft Server[br][br][b]SevTech: Ages - 3.2.0[/b][br]The ultimate advanced progression modpack! Watch development at: darkosto.tv/SevTechLive[br]Version tags available:[br] - 3.2.3[br] - 3.2.2[br] - 3.2.0[br][br][br]Setup:[br][li]You must accept the EULA by setting the [b]EULA[/b] variable to [span style='color: #00E800;']true[/span] or the install will fail.[br]Optional:[br][li]You can setup a comma separated list of players who will have admin privileges in game by setting [b]OPS[/b]</Overview>
   <Category>GameServers:</Category>
   <ExtraSearchTerms>minecraft</ExtraSearchTerms>
-  <Icon>https://media.forgecdn.net/avatars/147/67/636574428512291945.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Goobaroo/unraid-templates/main/images/sevtechages_server-icon.png</Icon>
   <Labels/>
   <Config
       Type="Path"
